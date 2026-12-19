@@ -1,7 +1,7 @@
 # Clustering wastewater treatment plants in Santiago, Dominican Republic
 
 Unsupervised learning on public data: what **operating profiles** do the city's treatment plants have, and
-which **months are unusual enough to review**? It compares **K-Means** and **DBSCAN** on eight years of
+which **months are unusual enough to review**? It compares **K-Means** and **DBSCAN** on 2018-2026
 laboratory measurements, following CRISP-DM.
 
 Individual *Machine Learning* coursework, ITLA (2026). Author: Cristian Carrera. The notebook is in Spanish.
