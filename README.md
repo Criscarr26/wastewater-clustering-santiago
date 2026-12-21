@@ -4,7 +4,7 @@ Unsupervised learning on public data: what **operating profiles** do the city's 
 which **months are unusual enough to review**? It compares **K-Means** and **DBSCAN** on 2018-2026
 laboratory measurements, following CRISP-DM.
 
-Individual *Machine Learning* coursework, ITLA (2026). Author: Cristian Carrera. The notebook is in Spanish.
+Individual *Machine Learning* coursework, ITLA (2026). Author: Cristian Carrera. The notebook's text and comments were translated to English on 2026-12-21; its printed messages, chart labels and saved figures stay in Spanish because they come from the original run, and the CORAASAN data uses Spanish names.
 
 ![Clusters found by K-Means and DBSCAN, projected with PCA](figures/clusters_pca.png)
 
